@@ -7,6 +7,10 @@ heading when `development` is released to `master`.
 
 ## [Unreleased]
 
+### Changed
+
+- Session rules for agent Sessions in `docs/agents/sessions.md`: implementation reports, the `spec` label, Types and Rework. The `## Agent skills` block points at it.
+
 ## [0.1.1] - 2026-10-23
 
 ### Added
